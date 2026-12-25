@@ -1,17 +1,11 @@
+### December Update 🚀 (Dec 2026)
 
-<?xml version="1.0" encoding="utf-8"?>
-<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
- "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
-<html>
-  <head>
-    <title>503 Backend.max_conn reached</title>
-  </head>
-  <body>
-    <h1>Error 503 Backend.max_conn reached</h1>
-    <p>Backend.max_conn reached</p>
-    <h3>Error 54113</h3>
-    <p>Details: cache-hhr-khhr2060056-HHR 1798146235 393331771</p>
-    <hr>
-    <p>Varnish cache server</p>
-  </body>
-</html>
+#### Summary of Features
+- Added feature for Airbnb channel for payout update, if Airbnb changes the payout or taxes etc after checking they will notify us and we will make a modified booking
+- Hostelworld Messaging is added (Beta) contact us if you want to try it and we will notify the OTA which property ID to enable
+
+
+#### Coming Soon
+- View Roadmap: https://feedback.roxiehub.net/roadmap
+
+[Link to Changelog](https://docs.roxiehub.net/changelog)
